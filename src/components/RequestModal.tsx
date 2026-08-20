@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { X, Send, Calendar, MessageSquare, Package, Building2 } from 'lucide-react';
+import { Send, Calendar, Package, Building2 } from 'lucide-react';
 import type { Item } from '../types';
 import { useStore } from '../store/useStore';
-import { Button, Input, Textarea, Select, Modal } from './ui';
+import { Button, Input, Textarea, Modal } from './ui';
 
 interface RequestModalProps {
   item: Item;
@@ -154,7 +154,6 @@ export function RequestModal({ item, open, onClose }: RequestModalProps) {
           onChange={e => setForm(f => ({ ...f, message: e.target.value }))}
           placeholder="Any additional notes for the item owner..."
           rows={2}
-          icon={<MessageSquare className="h-4 w-4" />}
         />
 
         {!currentUser && (
